@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crezfy - Premium dining and unforgettable experiences.">
+  <title>Crezfy | Premium Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <nav class="navbar container">
+    <a href="#home" class="logo">CREZFY<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+      <li><a href="#menu">Our Menu</a></li><li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-btn">Book a Table</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <p class="eyebrow">WELCOME TO CREZFY</p>
+      <h1>Good Food.<br><span>Great Moments.</span></h1>
+      <p class="hero-description">Experience the perfect blend of taste, elegance and unforgettable dining.</p>
+      <div class="hero-buttons"><a href="#menu" class="btn btn-primary">Explore Menu</a><a href="#contact" class="btn btn-outline">Reserve a Table</a></div>
+    </div>
+    <div class="hero-bottom"><span>FRESH INGREDIENTS</span><span>CRAFTED WITH LOVE</span><span>EXCEPTIONAL TASTE</span></div>
+  </section>
+  <section class="about section-padding" id="about">
+    <div class="container about-grid">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Elegant restaurant interior"><div class="image-label">A PLACE TO ENJOY</div></div>
+      <div class="about-content"><p class="eyebrow">OUR STORY</p><h2>More Than Food,<br>It's an <span>Experience.</span></h2>
+        <p>At Crezfy, we believe every meal should be special. Our passion for quality ingredients, creative cooking and warm hospitality makes every visit memorable.</p>
+        <p>From delicious starters to unforgettable main courses, every dish is prepared with care.</p>
+        <a href="#menu" class="text-link">Discover Our Menu →</a>
+      </div>
+    </div>
+  </section>
+  <section class="menu-section section-padding" id="menu">
+    <div class="container">
+      <div class="section-heading"><p class="eyebrow">OUR SPECIALITIES</p><h2>Discover Our <span>Menu</span></h2><p>Fresh flavours. Beautiful presentation. Great taste.</p></div>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="starter">Starters</button><button class="filter-btn" data-filter="main">Main Course</button><button class="filter-btn" data-filter="dessert">Desserts</button>
+      </div>
+      <div class="menu-grid">
+        <article class="food-card" data-category="starter"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=700&q=85" alt="Fresh garden salad"><div class="food-info"><div class="food-title"><h3>Garden Fresh Salad</h3><span>₹199</span></div><p>Fresh greens with a delicious house dressing.</p></div></article>
+        <article class="food-card" data-category="main"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=85" alt="Italian pizza"><div class="food-info"><div class="food-title"><h3>Classic Italian Pizza</h3><span>₹349</span></div><p>Freshly baked pizza with rich flavours.</p></div></article>
+        <article class="food-card" data-category="main"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=85" alt="Grilled food platter"><div class="food-info"><div class="food-title"><h3>Grilled Special</h3><span>₹399</span></div><p>A delicious chef-inspired grilled platter.</p></div></article>
+        <article class="food-card" data-category="starter"><img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=700&q=85" alt="Fresh prepared dish"><div class="food-info"><div class="food-title"><h3>Chef's Special</h3><span>₹249</span></div><p>A delightful creation made with fresh ingredients.</p></div></article>
+        <article class="food-card" data-category="dessert"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=85" alt="Ice cream dessert"><div class="food-info"><div class="food-title"><h3>Premium Ice Cream</h3><span>₹149</span></div><p>A sweet and creamy finish to your meal.</p></div></article>
+        <article class="food-card" data-category="dessert"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Chocolate cake"><div class="food-info"><div class="food-title"><h3>Chocolate Delight</h3><span>₹179</span></div><p>Rich chocolate cake for dessert lovers.</p></div></article>
+      </div>
+    </div>
+  </section>
+  <section class="experience section-padding"><div class="container experience-content"><p class="eyebrow">THE CREZFY EXPERIENCE</p><h2>Made With Passion.<br>Served With <span>Love.</span></h2><a href="#contact" class="btn btn-primary">Visit Us Today</a></div></section>
+  <section class="testimonials section-padding"><div class="container"><div class="section-heading"><p class="eyebrow">CUSTOMER LOVE</p><h2>What People <span>Say</span></h2></div>
+    <div class="review-grid">
+      <div class="review-card"><div class="stars">★★★★★</div><p>"Beautiful atmosphere and a wonderful dining experience."</p><h4>— Sample Customer Review</h4></div>
+      <div class="review-card"><div class="stars">★★★★★</div><p>"Loved the presentation, service and overall experience."</p><h4>— Sample Customer Review</h4></div>
+      <div class="review-card"><div class="stars">★★★★★</div><p>"A lovely place to enjoy a meal with friends and family."</p><h4>— Sample Customer Review</h4></div>
+    </div>
+  </div></section>
+  <section class="contact section-padding" id="contact"><div class="container contact-grid">
+    <div><p class="eyebrow">COME SAY HELLO</p><h2>Let's Make Your<br>Next Meal <span>Special.</span></h2><p class="contact-description">Have a question or want to reserve a table? Contact us today.</p></div>
+    <div class="contact-card"><h3>Visit Crezfy</h3><p>📍 Your Restaurant Address</p><p>🕒 Monday – Sunday: 11 AM – 11 PM</p><p>📞 +91 XXXXX XXXXX</p><a href="#" class="btn btn-primary" id="whatsappButton">Contact on WhatsApp</a></div>
+  </div></section>
+</main>
+<footer class="footer"><div class="container footer-content"><a href="#home" class="logo">CREZFY<span>.</span></a><p>© <span id="year"></span> Crezfy. All rights reserved.</p><a href="#home">Back to top ↑</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
